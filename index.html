@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>منصة التدريب المهني</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>منصة التدريب المهني</h1>
+<div id="datetime"></div>
+</header>
+<main>
+<section id="dashboard">
+<h2>لوحة التقدم</h2>
+<p>المستوى: <span id="level">1</span></p>
+<p>XP: <span id="xp">0</span></p>
+<p>الراتب الشهري: <span id="salary">3000</span>﷼</p>
+<p>آخر تقييم: <span id="rating">ضعيف</span></p>
+<p>الشارات: <span id="badges">لا يوجد</span></p>
+<button onclick="exportData()">تصدير تقرير JSON</button>
+</section>
+<section id="paths">
+<h2>مسارات التدريب</h2>
+<button onclick="openPath('المحاسبة')">المحاسبة</button>
+<button onclick="openPath('المالية')">المالية</button>
+<button onclick="openPath('الإدارة')">الإدارة</button>
+<button onclick="openPath('الاقتصاد')">الاقتصاد</button>
+<button onclick="openPath('الإحصاء')">الإحصاء</button>
+<button onclick="openPath('اللغة الإنجليزية')">اللغة الإنجليزية</button>
+<button onclick="openPath('الذكاء الاصطناعي')">الذكاء الاصطناعي</button>
+<button onclick="openPath('مهارات أخرى')">مهارات أخرى</button>
+</section>
+<section id="pathContent">
+<h2>تفاصيل المسار</h2>
+<p>اختر مسارًا لتبدأ فيه المهام.</p>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
+
